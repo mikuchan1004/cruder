@@ -25,3 +25,7 @@
 - 5분이상 해서 막히면 팀원이나 강사님에게 도움 요청하기
 
   - 막혔을때 어떤부분이 막혔는지 자세하게 설명할 것. 
+
+## 스크린샷 
+
+<img width="1905" height="1767" alt="image" src="https://github.com/user-attachments/assets/197071d0-f91f-428e-b4f3-9c199e11a869" />
