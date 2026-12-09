@@ -398,10 +398,10 @@ if not GEMINI_API_KEY :
 
 gemini=genai.Client(api_key=GEMINI_API_KEY)
 
-# 지원하는 임베딩 모델 확인용
-for model in gemini.models.list():
-    if "embed" in model.name:
-        print("지원되는 임베딩 모델:", model.name)
+# 지원하는 임베딩 모델 확인용 (서버 시작 시 네트워크 오류 방지를 위해 주석 처리)
+# for model in gemini.models.list():
+#     if "embed" in model.name:
+#         print("지원되는 임베딩 모델:", model.name)
 
 # gemini에서 사용할 타입들
 from google.genai import types
